@@ -394,6 +394,11 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 - [Real Estate Finance Jobs](../../../real-estate-finance-jobs)
 - [Quant, Trading and Hedge Fund Jobs](../../../quant-trading-hedge-fund-jobs)
 - [Investment Banking Jobs](../../../investment-banking-jobs)
+- [New York Finance Jobs](../../../nyc-finance-jobs)
+- [Chicago Finance Jobs](../../../chicago-finance-jobs)
+- [Boston Finance Jobs](../../../boston-finance-jobs)
+- [Asset Management and Private Markets Jobs](../../../asset-management-jobs)
+- [Law Firm Attorney Jobs](../../../law-firm-attorney-jobs)
 
 ---
 Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd). Spotted a wrong tag? Open an issue.
