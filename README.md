@@ -1,6 +1,6 @@
 # Paralegal and Legal Jobs That Don't Require a JD
 
-**443 open roles at 136 employers** · updated December 22, 2026
+**445 open roles at 138 employers** · updated December 22, 2026
 
 Paralegal, legal assistant and legal support roles at law firms and in-house legal teams that are open to undergrads and recent grads. A common gap-year path before law school.
 
@@ -431,7 +431,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd) | Records Clerk | Fort Lauderdale | 0-2 yrs | 2026-11-24 | [Apply](https://www.bellavego.com/jobs/greenberg-traurig-records-clerk-d1d191d?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd) |
 | [Invesco](https://www.bellavego.com/firms/invesco?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd) | Compliance Manager | New York +more | 0-2 yrs | 2026-11-24 | [Apply](https://www.bellavego.com/jobs/invesco-compliance-manager-a9cec88?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd) |
 
-…and 43 more on [BellAveGo](https://www.bellavego.com/law/no-jd-required?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd).
+…and 45 more on [BellAveGo](https://www.bellavego.com/law/no-jd-required?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd).
 
 ## How this list works
 
