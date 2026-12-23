@@ -1,6 +1,6 @@
 # Paralegal and Legal Jobs That Don't Require a JD
 
-**461 open roles at 155 employers** · updated December 22, 2026
+**461 open roles at 155 employers** · updated December 23, 2026
 
 Paralegal, legal assistant and legal support roles at law firms and in-house legal teams that are open to undergrads and recent grads. A common gap-year path before law school.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Morgan and Morgan (38), Quintairos Prieto (33), Marshall Dennehey (18), Greenberg Traurig (18), DLA Piper (18), Sedgwick (17), ACLU (12), Fragomen (10)
 
-**71 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd).
+**70 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd).
 
 **Get your best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/law/no-jd-required?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd).
 
@@ -104,7 +104,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | Leasing Compliance Manager | Jacksonville | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd) |
 | *Members only* | Paralegal II - Connecticut | Hartford | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd) |
 | *Members only* | Paralegal II - Sacramento | Sacramento | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd) |
-| *Members only* | Intellectual Property Legal Assistant - Professional Apprenticeship | Washington | 0-2 yrs | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd) |
+| Hylton-Rodic Law | Intellectual Property Legal Assistant - Professional Apprenticeship | Washington | 0-2 yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/hylton-rodic-law-intellectual-property-legal-assistant-professional-apprenticeship-0e40c3b?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd) |
 | [EY](https://www.bellavego.com/firms/ey?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd) | Financial Services Risk Management, Structured Finance - Transactions, Senior | New York | 1+ yr | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/ey-financial-services-risk-management-structured-finance-transactions-sen-d8d627b?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd) |
 | Primerica | Internet Compliance Analyst 2 | Duluth | 0-2 yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/primerica-internet-compliance-analyst-2-d24815b?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd) |
 | The Hartford | Paralegal Insurance Defense | Alpharetta +more | 1+ yr | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/the-hartford-paralegal-insurance-defense-574f7ee?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd) |
