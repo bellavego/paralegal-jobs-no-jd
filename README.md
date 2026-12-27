@@ -2,17 +2,17 @@
 
 Paralegal, legal assistant and legal support roles at law firms and in-house legal teams that are open to undergrads and recent grads. A common gap-year path before law school.
 
-**How to open a role**
+**303 jobs on this list are free to open. No account needed.** Click a title, then Apply on its page takes you to the original posting.
 
-1. Click its title, or the link at the end of its row. That opens the role's page on BellAveGo, and Apply there takes you to the original posting. No account needed.
-2. A role is free for everyone once it is three days old. 24 roles on this list are newer than that, so the employer is hidden until the date shown. Members see them now: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-trial), card needed, then $17 a month.
-3. Other lists. **Finance:** [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). **Law:** [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Entry-level legal jobs](https://github.com/bellavego/entry-level-legal-jobs). **Real estate:** [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level), [Real estate finance jobs](https://github.com/bellavego/real-estate-finance-jobs).
+**24 newer ones are open to members now.** They were posted in the last 3 days, and their employers are hidden here until the date shown. [See the newest titles](#new-in-the-last-3-days-24) or [the matching page on BellAveGo](https://www.bellavego.com/law/no-jd-required?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-new). Membership is a 7-day trial, card needed, then $17 a month.
 
 **426 open postings from 169 employers on our board** (327 different jobs; some are posted once per office) · updated December 26, 2026, once a day · [search and filter them](https://www.bellavego.com/law/no-jd-required?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.search)
 
 **Employers with the most open roles:** Morgan and Morgan (14), Greenberg Traurig (12), DLA Piper (11), Marshall Dennehey (10), Quintairos Prieto (7), Cleary Gottlieb (6). 151 postings state pay and 9 state a closing date.
 
 Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (24)](#new-in-the-last-3-days-24)
+
+**Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
 ## Closing soonest
 
@@ -337,9 +337,11 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | Neighborhood Defender Service | [Summer Law Intern - NDS Detroit](https://www.bellavego.com/jobs/neighborhood-defender-service-summer-law-intern-nds-detroit-27e9708?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.role) | Detroit, MI | Internship |  | Sep 29 | [Apply](https://www.bellavego.com/jobs/neighborhood-defender-service-summer-law-intern-nds-detroit-27e9708?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.apply) |
 | [Skadden](https://www.bellavego.com/firms/skadden/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.firm) | [Washington, D.C. - Cybersecurity and Data Privacy Entry Level Associate](https://www.bellavego.com/jobs/skadden-washington-d-c-cybersecurity-and-data-privacy-entry-level-associate-e227ad1?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.role) | Washington, DC | Class of 2027 |  | Sep 1 | [Apply](https://www.bellavego.com/jobs/skadden-washington-d-c-cybersecurity-and-data-privacy-entry-level-associate-e227ad1?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.apply) |
 
+**24 newer jobs** open to everyone within 3 days. Members can apply now: [see them](#new-in-the-last-3-days-24).
+
 ## New in the last 3 days (24)
 
-These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.new-trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+These are the newest roles on our board. Each opens to everyone on the date in its row. Members see the employer and the link to apply now. **Free trial** in a row starts with that role: 7 days, card needed, then $17 a month. Cancel before day 7 and you pay nothing.
 
 | Role | Location | Level | Link |
 |---|---|---|---|
@@ -380,7 +382,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.calendar) for Google, Apple or Outlook.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.answers).
 
-Membership adds the newest roles and up to two emails a day with roles that fit you: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/law/no-jd-required?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.trial). 7-day trial, card needed, then $17 a month; cancel before day 7 and you pay nothing.
 
 ## Related lists
 
@@ -388,6 +390,7 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [Summer 2027 Finance Internships and Law Internships](../../../summer-2027-internships-finance-law)
 - [Entry-Level Legal Jobs](../../../entry-level-legal-jobs)
 - [Summer 2027 Legal Internships](../../../summer-2027-legal-internships)
+- [1L Summer Associate Programs and 1L Internships, Summer 2027](../../../1l-summer-associate-2027)
 - [Law Firm Attorney Jobs](../../../law-firm-attorney-jobs)
 - [Florida Legal Jobs](../../../florida-legal-jobs)
 - [Compliance, Privacy and Risk Jobs](../../../compliance-risk-jobs)
@@ -395,7 +398,6 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [California Law Jobs](../../../california-law-jobs)
 - [Texas Law Jobs](../../../texas-law-jobs)
 - [Washington DC Law Jobs](../../../dc-law-jobs)
-- [In-House Legal and General Counsel Jobs](../../../in-house-legal-jobs)
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
