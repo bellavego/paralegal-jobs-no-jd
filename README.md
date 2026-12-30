@@ -1,31 +1,51 @@
 # Paralegal and Legal Jobs That Don't Require a JD
 
+**[Do you need a certificate to get a paralegal job?](https://www.bellavego.com/answers/do-you-need-a-paralegal-certificate?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.answer)** Usually not. As of December 29, 2026, BellAveGo lists 144 paralegal and legal assistant jobs whose postings mention a paralegal certificate, at 46 employers.
+
 Paralegal, legal assistant and legal support roles at law firms and in-house legal teams that are open to undergrads and recent grads. A common gap-year path before law school.
 
-**364 jobs on this list are free to open. No account needed.** Click a title, then Apply on its page takes you to the original posting.
+**364 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/law/no-jd-required?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-search).
 
-**8 newer ones are open to members now.** They were posted in the last 3 days, and their employers are hidden here until the date shown. [See the newest titles](#new-in-the-last-3-days-8) or [the matching page on BellAveGo](https://www.bellavego.com/law/no-jd-required?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-new). Membership is a 7-day trial, card needed, then $17 a month.
+Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (8)](#new-in-the-last-3-days-8)
 
-**500 open postings from 189 employers on our board** (372 different jobs; some are posted once per office) · updated December 29, 2026, once a day · [search and filter them](https://www.bellavego.com/law/no-jd-required?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.search)
+**Closing in the next 14 days (2 jobs)**
+
+- **Jan 6** · [Legal Assistant (Primarily Home)](https://www.bellavego.com/jobs/american-family-legal-assistant-primarily-home-ce894a0?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-closing) · American Family · Las Vegas, NV
+- **Jan 8** · [Spelman Pre-Law Paralegal Internship (Summer 2027)](https://www.bellavego.com/jobs/kostelanetz-spelman-pre-law-paralegal-internship-summer-2027-a98b7ce?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-closing) · Kostelanetz · New York, NY
+- [More closing dates](#more-closing-dates)
+
+**Newest free jobs**
+
+- [2027 Summer Internship for College Students](https://www.bellavego.com/jobs/travis-county-attorney-2027-summer-internship-for-college-students-01a3799?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-free) · Travis County Attorney · Austin, TX · posted Dec 26
+- [Undergraduate Student Investigator, Summer](https://www.bellavego.com/jobs/federal-public-defender-new-jersey-undergraduate-student-investigator-summer-5049be4?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-free) · Federal Public Defender, New Jersey · Newark, NJ · posted Dec 26
+- [Litigation Assistant](https://www.bellavego.com/jobs/rubenstein-law-litigation-assistant-f89796c?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-free) · Rubenstein Law · Newark, Manhattan · posted Dec 25
+- [Regulatory Compliance Analyst](https://www.bellavego.com/jobs/nasdaq-regulatory-compliance-analyst-5e1a187?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-free) · Nasdaq · Philadelphia, PA · posted Dec 24
+- [Paralegal (NJ)](https://www.bellavego.com/jobs/petrelli-previtera-paralegal-nj-b1cde66?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-free) · Petrelli Previtera · Remote · posted Dec 24
+
+**Members can open 8 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/law/no-jd-required?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-new) or [the titles below](#new-in-the-last-3-days-8). 7-day trial, card needed, then $17 a month.
+
+**Closest lists:** [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs) · [Compliance, Privacy and Risk Jobs](https://github.com/bellavego/compliance-risk-jobs) · [New York Law Jobs](https://github.com/bellavego/nyc-law-jobs)
+
+**500 open postings from 189 employers on our board** (372 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Morgan and Morgan (14), Greenberg Traurig (12), DLA Piper (11), Marshall Dennehey (10), Quintairos Prieto (7), Cleary Gottlieb (6). 204 postings state pay and 11 state a closing date.
 
-Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (8)](#new-in-the-last-3-days-8)
-
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-## Closing soonest
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/paralegal-jobs-no-jd/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+
+## More closing dates
 
 | Closes | Employer | Roles |
 |---|---|---|
-| Jan 6 | American Family | [Legal Assistant (Primarily Home)](https://www.bellavego.com/jobs/american-family-legal-assistant-primarily-home-ce894a0?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.closing) |
-| Jan 8 | Kostelanetz | [Spelman Pre-Law Paralegal Internship (Summer 2027)](https://www.bellavego.com/jobs/kostelanetz-spelman-pre-law-paralegal-internship-summer-2027-a98b7ce?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.closing) |
 | Jan 15 | DLA Piper | [2027 Summer Intern - Raja Gaddipati Fellowship](https://www.bellavego.com/jobs/dla-piper-2027-summer-intern-raja-gaddipati-fellowship-0ae6f70?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.closing) |
 | Jan 31 | Federal Public Defender, New Jersey | [Undergraduate Student Investigator, Summer](https://www.bellavego.com/jobs/federal-public-defender-new-jersey-undergraduate-student-investigator-summer-5049be4?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.closing) |
 | Feb 5 | Lawyers Committee for Civil Rights | [2027 Summer Undergraduate Intern](https://www.bellavego.com/jobs/lawyers-committee-for-civil-rights-2027-summer-undergraduate-intern-930fc87?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.closing) |
 | Feb 26 | Vorys | [2027 Scientific Advisor and Patent Agent (SAPA) Intern](https://www.bellavego.com/jobs/vorys-2027-scientific-advisor-and-patent-agent-sapa-intern-a1f9fef?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.closing) |
 | Feb 28 | MFS Investment Management | [Compliance Specialist](https://www.bellavego.com/jobs/mfs-investment-management-compliance-specialist-e004f93?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.closing) |
 | Mar 1 | Federal Reserve Bank of New York | [2027 Intern - PhD Dissertation Fellow](https://www.bellavego.com/jobs/federal-reserve-bank-of-new-york-2027-intern-phd-dissertation-fellow-770ded1?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.closing) |
+| Mar 1 | Pennsylvania Innocence Project | [Criminal Justice Internship for Undergraduate Students, Summer 2027](https://www.bellavego.com/jobs/pennsylvania-innocence-project-criminal-justice-internship-for-undergraduate-students-summer-2027-57f2a56?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.closing) |
+| Mar 3 | Chamberlain Hrdlicka | [Tax Controversy & Litigation Paralegal](https://www.bellavego.com/jobs/chamberlain-hrdlicka-tax-controversy-litigation-paralegal-5813245?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.closing) |
 
 Dates are the ones employers state in their own postings; most state none. Later dates are marked in the tables below. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.deadlines).
 
