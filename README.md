@@ -1,34 +1,34 @@
 # Paralegal and Legal Jobs That Don't Require a JD
 
-**[Do you need a certificate to get a paralegal job?](https://www.bellavego.com/answers/do-you-need-a-paralegal-certificate?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.answer)** Usually not. As of December 31, 2026, BellAveGo lists 180 paralegal and legal assistant jobs whose postings mention a paralegal certificate, at 63 employers.
+Paralegal, legal assistant and legal support roles at law firms and in-house legal teams that are open to undergrads and recent grads.
 
-Paralegal, legal assistant and legal support roles at law firms and in-house legal teams that are open to undergrads and recent grads. A common gap-year path before law school.
+**332 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/no-jd-required?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-search).
 
-**332 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/law/no-jd-required?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-search).
-
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (12)](#new-in-the-last-3-days-12)
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-account).** Free account with Google, no card. You need it to apply, and it shows the 12 newest roles here now ([titles](#new-in-the-last-3-days-12)).
 
 **Closing in the next 14 days (4 jobs)**
 
-- **Jan 5** · [Pre-Law Paralegal (June 2027 Start Date)](https://www.bellavego.com/jobs/kostelanetz-pre-law-paralegal-june-2027-start-date-884b5b3?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-closing) · Kostelanetz · New York, NY +1
-- **Jan 6** · [Legal Assistant (Primarily Home)](https://www.bellavego.com/jobs/american-family-legal-assistant-primarily-home-ce894a0?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-closing) · American Family · Las Vegas, NV
-- **Jan 8** · [Spelman Pre-Law Paralegal Internship (Summer 2027)](https://www.bellavego.com/jobs/kostelanetz-spelman-pre-law-paralegal-internship-summer-2027-a98b7ce?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-closing) · Kostelanetz · New York, NY
-- **Jan 11** · [Paralegal, Two Year Analyst Program](https://www.bellavego.com/jobs/hamilton-lane-paralegal-two-year-analyst-program-a1fd970?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-closing) · Hamilton Lane · Conshohocken, PA
+- **Jan 5** · [Pre-Law Paralegal (June 2027 Start Date)](https://www.bellavego.com/jobs/kostelanetz-pre-law-paralegal-june-2027-start-date-884b5b3?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-closing) · Kostelanetz · New York, NY +1 · $70K-$77K a year
+- **Jan 6** · [Legal Assistant (Primarily Home)](https://www.bellavego.com/jobs/american-family-legal-assistant-primarily-home-ce894a0?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-closing) · American Family · Las Vegas, NV · $52K-$76K a year
+- **Jan 8** · [Spelman Pre-Law Paralegal Internship (Summer 2027)](https://www.bellavego.com/jobs/kostelanetz-spelman-pre-law-paralegal-internship-summer-2027-a98b7ce?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-closing) · Kostelanetz · New York, NY · $80K yearly rate
+- **Jan 11** · [Paralegal, Two Year Analyst Program](https://www.bellavego.com/jobs/hamilton-lane-paralegal-two-year-analyst-program-a1fd970?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-closing) · Hamilton Lane · Conshohocken, PA · $70K a year
 - [More closing dates](#more-closing-dates)
+
+Jump to: [New in the last 3 days (12)](#new-in-the-last-3-days-12)
 
 **Newest free jobs**
 
-- [Finance & Business Compliance Analyst I](https://www.bellavego.com/jobs/state-of-north-carolina-finance-business-compliance-analyst-i-34fd4ee?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-free) · State of North Carolina · Wake County, NC · posted Dec 28
-- [Housing Intake and Assessment - Staff Attorney](https://www.bellavego.com/jobs/community-legal-aid-socal-housing-intake-and-assessment-staff-attorney-25de05f?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-free) · Community Legal Aid SoCal · Santa Ana, CA · posted Dec 28
-- [Estate Planning Coordinator](https://www.bellavego.com/jobs/rosenblum-law-estate-planning-coordinator-a0a9094?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-free) · Rosenblum Law · Clifton, NJ · posted Dec 28
-- [Legal Practice Specialist - Flagstaff or Portland](https://www.bellavego.com/jobs/drummond-woodsum-legal-practice-specialist-flagstaff-or-portland-ef30022?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-free) · Drummond Woodsum · Portland, ME · posted Dec 28
+- [Finance & Business Compliance Analyst I](https://www.bellavego.com/jobs/state-of-north-carolina-finance-business-compliance-analyst-i-34fd4ee?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-free) · State of North Carolina · Wake County, NC · $43K-$69K a year · posted Dec 28
+- [Housing Intake and Assessment - Staff Attorney](https://www.bellavego.com/jobs/community-legal-aid-socal-housing-intake-and-assessment-staff-attorney-25de05f?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-free) · Community Legal Aid SoCal · Santa Ana, CA · $80K-$98K a year · posted Dec 28
+- [Estate Planning Coordinator](https://www.bellavego.com/jobs/rosenblum-law-estate-planning-coordinator-a0a9094?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-free) · Rosenblum Law · Clifton, NJ · $65K-$70K a year · posted Dec 28
+- [Legal Practice Specialist - Flagstaff or Portland](https://www.bellavego.com/jobs/drummond-woodsum-legal-practice-specialist-flagstaff-or-portland-ef30022?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-free) · Drummond Woodsum · Portland, ME · $58K-$82K a year · posted Dec 28
 - [AML Operations Control Analyst-KYC](https://www.bellavego.com/jobs/bank-of-america-aml-operations-control-analyst-kyc-8dbe68d?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-free) · Bank of America · Addison · posted Dec 28
 
-**A free account opens 12 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/law/no-jd-required?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-new) or [the titles below](#new-in-the-last-3-days-12). Sign in with Google, no card.
-
 **Closest lists:** [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs) · [Compliance, Privacy and Risk Jobs](https://github.com/bellavego/compliance-risk-jobs) · [New York Law Jobs](https://github.com/bellavego/nyc-law-jobs)
+
+A common gap-year path before law school.
+
+**[Do you need a certificate to get a paralegal job?](https://www.bellavego.com/answers/do-you-need-a-paralegal-certificate?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.answer)** Usually not. As of December 31, 2026, BellAveGo lists 180 paralegal and legal assistant jobs whose postings mention a paralegal certificate, at 63 employers.
 
 **454 open postings from 179 employers on our board** (344 different jobs; some are posted once per office).
 
@@ -36,7 +36,7 @@ Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (1
 
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/paralegal-jobs-no-jd/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/paralegal-jobs-no-jd/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -442,4 +442,4 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/paralegal-jobs-no-jd/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/paralegal-jobs-no-jd/issues/new).
