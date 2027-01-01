@@ -4,7 +4,7 @@ Paralegal, legal assistant and legal support roles at law firms and in-house leg
 
 **332 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/no-jd-required?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-search).
 
-**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-account).** Free account with Google, no card. You need it to apply, and it shows the 12 newest roles here now ([titles](#new-in-the-last-3-days-12)).
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-account).** Free account with Google, no card. You need it to apply, and it shows the 9 newest roles here now ([titles](#new-in-the-last-3-days-9)).
 
 **Closing in the next 14 days (4 jobs)**
 
@@ -14,7 +14,7 @@ Paralegal, legal assistant and legal support roles at law firms and in-house leg
 - **Jan 11** · [Paralegal, Two Year Analyst Program](https://www.bellavego.com/jobs/hamilton-lane-paralegal-two-year-analyst-program-a1fd970?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-closing) · Hamilton Lane · Conshohocken, PA · $70K a year
 - [More closing dates](#more-closing-dates)
 
-Jump to: [New in the last 3 days (12)](#new-in-the-last-3-days-12)
+Jump to: [New in the last 3 days (9)](#new-in-the-last-3-days-9)
 
 **Newest free jobs**
 
@@ -24,13 +24,13 @@ Jump to: [New in the last 3 days (12)](#new-in-the-last-3-days-12)
 - [Legal Practice Specialist - Flagstaff or Portland](https://www.bellavego.com/jobs/drummond-woodsum-legal-practice-specialist-flagstaff-or-portland-ef30022?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-free) · Drummond Woodsum · Portland, ME · $58K-$82K a year · posted Dec 28
 - [AML Operations Control Analyst-KYC](https://www.bellavego.com/jobs/bank-of-america-aml-operations-control-analyst-kyc-8dbe68d?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-free) · Bank of America · Addison · posted Dec 28
 
-**Closest lists:** [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs) · [Compliance, Privacy and Risk Jobs](https://github.com/bellavego/compliance-risk-jobs) · [New York Law Jobs](https://github.com/bellavego/nyc-law-jobs)
+**Closest lists:** [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs) · [Remote Legal Jobs](https://github.com/bellavego/remote-legal-jobs) · [Compliance, Privacy and Risk Jobs](https://github.com/bellavego/compliance-risk-jobs) · [New York Law Jobs](https://github.com/bellavego/nyc-law-jobs)
 
 A common gap-year path before law school.
 
 **[Do you need a certificate to get a paralegal job?](https://www.bellavego.com/answers/do-you-need-a-paralegal-certificate?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.answer)** Usually not. As of December 31, 2026, BellAveGo lists 180 paralegal and legal assistant jobs whose postings mention a paralegal certificate, at 63 employers.
 
-**454 open postings from 179 employers on our board** (344 different jobs; some are posted once per office).
+**454 open postings from 179 employers on our board** (341 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Morgan and Morgan (14), Greenberg Traurig (12), DLA Piper (11), Marshall Dennehey (10), Cleary Gottlieb (6), Davis Polk (6). 223 postings state pay and 16 state a closing date.
 
@@ -390,9 +390,9 @@ Dates are the ones employers state in their own postings; most state none. Later
 | [Public Counsel](https://www.bellavego.com/firms/public-counsel/2027-summer?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.firm) | [2027 Summer Intern - Immigrants' Rights Project](https://www.bellavego.com/jobs/public-counsel-2027-summer-intern-immigrants-rights-project-9274a02?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.role) | Los Angeles, CA | Summer 2027 |  | Sep 1 | [Apply](https://www.bellavego.com/jobs/public-counsel-2027-summer-intern-immigrants-rights-project-9274a02?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.apply) |
 | [Eckert Seamans](https://www.bellavego.com/firms/eckert-seamans?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.firm) | [Legal Support Intern](https://www.bellavego.com/jobs/eckert-seamans-legal-support-intern-178181b?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.role) | Pittsburgh, PA | Internship | $40K | Jun 19 | [Apply](https://www.bellavego.com/jobs/eckert-seamans-legal-support-intern-178181b?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.apply) |
 
-**12 newer jobs** open to everyone within 3 days. With a free account you can apply now: [see them](#new-in-the-last-3-days-12).
+**9 newer jobs** open to everyone within 3 days. With a free account you can apply now: [see them](#new-in-the-last-3-days-9).
 
-## New in the last 3 days (12)
+## New in the last 3 days (9)
 
 These are the newest roles on our board. Each opens to everyone on the date in its row. Members see the employer and the link to apply now. **See it free** in a row opens that role: sign in with Google, no card.
 
@@ -400,16 +400,13 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 |---|---|---|---|
 | Litigation Paralegal - Medical Malpractice | Tampa, FL | 1+ yr | [Opens Jan 2](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked) · [See it free](https://www.bellavego.com/sign-up?role=904dfe0&utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked-trial) |
 | Transaction Assistant - Private Equity | Chicago, IL | 1+ yr | [Opens Jan 2](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked) · [See it free](https://www.bellavego.com/sign-up?role=86354d0&utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked-trial) |
-| Bankruptcy Specialist II | Getzville, NY | 1+ yr | [Opens Jan 2](https://www.bellavego.com/law/entry-level/restructuring-bankruptcy?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked) · [See it free](https://www.bellavego.com/sign-up?role=9c763b9&utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked-trial) |
 | Pro Bono Scholar - Immigration Unit | Staten Island, NY | 0-2 yrs (est.) | [Opens Jan 2](https://www.bellavego.com/law/entry-level/immigration-law?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked) · [See it free](https://www.bellavego.com/sign-up?role=6c8770d&utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked-trial) |
 | Legal Administrative Assistant | White Plains, NY | 0-2 yrs (est.) | [Opens Jan 2](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked) · [See it free](https://www.bellavego.com/sign-up?role=db797dc&utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked-trial) |
 | Legal Support Assistant (Part-Time) | White Plains, NY | 0-2 yrs (est.) | [Opens Jan 2](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked) · [See it free](https://www.bellavego.com/sign-up?role=04ae5ed&utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked-trial) |
 | Family Law Legal Assistant & Paralegal | Lakeland, FL | 0-2 yrs (est.) | [Opens Jan 1](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked) · [See it free](https://www.bellavego.com/sign-up?role=7d846f7&utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked-trial) |
 | Staff Paralegal Intake & Assessment | Santa Ana, CA | 1+ yr | [Opens Jan 1](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked) · [See it free](https://www.bellavego.com/sign-up?role=ab35b7c&utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked-trial) |
 | Intake Specialist | Kansas City, MO | 0-2 yrs (est.) | [Opens Jan 1](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked) · [See it free](https://www.bellavego.com/sign-up?role=28b83e6&utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked-trial) |
-| Litigation Assistant | Andover, MA | 0-2 yrs (est.) | [Opens Jan 1](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked) · [See it free](https://www.bellavego.com/sign-up?role=d46afb1&utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked-trial) |
 | Legal Assistant (Litigation) | Mt Pleasant, SC | 0-2 yrs (est.) | [Opens Jan 1](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked) · [See it free](https://www.bellavego.com/sign-up?role=5623020&utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked-trial) |
-| Litigation Operations Support Analyst - Subpoena | Newark, NJ | 1+ yr | [Opens Jan 1](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked) · [See it free](https://www.bellavego.com/sign-up?role=4554396&utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked-trial) |
 
 ## How to read this list
 
