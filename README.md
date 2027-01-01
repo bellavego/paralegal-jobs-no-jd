@@ -2,7 +2,7 @@
 
 Paralegal, legal assistant and legal support roles at law firms and in-house legal teams that are open to undergrads and recent grads.
 
-**332 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/no-jd-required?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-search).
+**332 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/law/no-jd-required?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.top-account).** Free account with Google, no card. You need it to apply, and it shows the 9 newest roles here now ([titles](#new-in-the-last-3-days-9)).
 
@@ -26,17 +26,11 @@ Jump to: [New in the last 3 days (9)](#new-in-the-last-3-days-9)
 
 **Closest lists:** [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs) · [Remote Legal Jobs](https://github.com/bellavego/remote-legal-jobs) · [Compliance, Privacy and Risk Jobs](https://github.com/bellavego/compliance-risk-jobs) · [New York Law Jobs](https://github.com/bellavego/nyc-law-jobs)
 
+**Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
+
 A common gap-year path before law school.
 
 **[Do you need a certificate to get a paralegal job?](https://www.bellavego.com/answers/do-you-need-a-paralegal-certificate?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.answer)** Usually not. As of December 31, 2026, BellAveGo lists 180 paralegal and legal assistant jobs whose postings mention a paralegal certificate, at 63 employers.
-
-**454 open postings from 179 employers on our board** (341 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Morgan and Morgan (14), Greenberg Traurig (12), DLA Piper (11), Marshall Dennehey (10), Cleary Gottlieb (6), Davis Polk (6). 223 postings state pay and 16 state a closing date.
-
-**Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/paralegal-jobs-no-jd/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -408,9 +402,17 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 | Intake Specialist | Kansas City, MO | 0-2 yrs (est.) | [Opens Jan 1](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked) · [See it free](https://www.bellavego.com/sign-up?role=28b83e6&utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked-trial) |
 | Legal Assistant (Litigation) | Mt Pleasant, SC | 0-2 yrs (est.) | [Opens Jan 1](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked) · [See it free](https://www.bellavego.com/sign-up?role=5623020&utm_source=github&utm_medium=list&utm_campaign=paralegal-jobs-no-jd&utm_content=paralegal-jobs-no-jd.locked-trial) |
 
+## This list in numbers
+
+**454 open postings from 179 employers on our board** (341 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Morgan and Morgan (14), Greenberg Traurig (12), DLA Piper (11), Marshall Dennehey (10), Cleary Gottlieb (6), Davis Polk (6). 223 postings state pay and 16 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/paralegal-jobs-no-jd/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+
 ## How to read this list
 
-- Sources: employers' and recruiters' own career sites, read once a day. Closed postings drop off at the next update.
+- Sources: employers' own career sites, plus the job page of the National Association for Public Defense, read once a day. Closed postings drop off at the next update.
 - Class year comes from the posting. "(est.)" means our reader found no years of experience in the posting and we estimated them from the title and duties. Check the posting: some ask for more.
 - Pay is shown only when the posting states it, as a yearly figure (internship pay is converted to a yearly rate).
 
